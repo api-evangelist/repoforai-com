@@ -64,13 +64,59 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-RepoForAI is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+RepoForAI (RepoForAI.com) is an independent index of open-source AI repositories on GitHub, refreshed every six hours. It tracks 24-hour and 7-day star velocity, computes Engineering Health Scores, and records SPDX license verdicts for commercial use, with category tracks, curated collections and self-hosted alternatives to proprietary AI products. For developers it publishes a zero-key CORS JSON API (for example /api/trending), raw Markdown repository briefings at /repo/{owner}/{repo}.md, an llms.txt index, a remote HTTP MCP server at https://repoforai.com/mcp, and an MIT-licensed local MCP server on GitHub.
 
-**Areas:** Company
+**Areas:** Company · Open Source · Artificial Intelligence · GitHub · Repository Analytics · Software Licensing · Model Context Protocol · Developer Tools
 
 ## RepoForAI on APIs.io
 
 Everything profiled for RepoForAI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/repoforai-com/](https://apis.io/providers/repoforai-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [RepoForAI API](https://apis.io/apis/repoforai-com/repoforai-com-api/) — Read-only, keyless, CORS-enabled JSON API over the RepoForAI index of open-source AI repositories on GitHub, served from repoforai.com itself. The developer…
+- [RepoForAI Remote MCP Server](https://apis.io/apis/repoforai-com/repoforai-com-mcp/) — Read-only remote Model Context Protocol server (Streamable HTTP, protocol 2025-06-18 and 2025-03-26), no API key. The server card served at the endpoint…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Repoforai Com Context](https://apis.io/jsonld/repoforai-com/repoforai-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [RepoForAI Openapi Generated Overlay](https://apis.io/overlays/repoforai-com/repoforai-com-openapi-generated-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RepoForAI API Rules](https://apis.io/rules/repoforai-com/repoforai-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [RepoForAI Authentication](https://apis.io/security/repoforai-com/repoforai-com-authentication/)
+- [RepoForAI Domain Security](https://apis.io/security/repoforai-com/repoforai-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [RepoForAI Plans Pricing](https://apis.io/plans/repoforai-com/repoforai-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [RepoForAI Rate Limits](https://apis.io/rate-limits/repoforai-com/repoforai-com-rate-limits/)
 
 ## Where to find this API
 
@@ -78,10 +124,57 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://repoforai.com)
 - [Documentation](https://repoforai.com/developers)
+- [Terms of service](https://repoforai.com/terms)
+- [Privacy policy](https://repoforai.com/privacy)
+- [GitHub](https://github.com/repoforai)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/repoforai-com/](https://apis.io/providers/repoforai-com/).
+**Kin Score 43.9** — developing · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 44.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 44.5 |
+| Access clarity | 17.0 |
+
+**Agent readiness 26.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/repoforai-com/](https://apis.io/providers/repoforai-com/).
 
 ## How this profile is made
 
